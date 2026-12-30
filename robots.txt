@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kai-abyss.github.io/Fumi-Studio/sitemap.xml

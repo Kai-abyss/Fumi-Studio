@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tragos Spathi — Official Studio &amp; FumiStudio-Translate 1.0</title>
+  <meta name="description" content="Tragos Spathi (Tragos Spathy) là studio phát triển phần mềm và trò chơi độc lập tại Việt Nam, tác giả của FumiStudio-Translate 1.0 — công cụ dịch, xóa thoại (redraw) và dàn chữ (typeset) truyện tranh AI viết bằng Rust + egui + ONNX Runtime cho Windows." />
+  <meta name="keywords" content="Tragos Spathi, Tragos Spathy, FumiStudio, FumiStudio-Translate, AI Manga Translator, dịch truyện tranh AI, manga redraw typeset, indie studio Vietnam, Rust egui ONNX" />
+  <meta name="author" content="Tragos Spathi" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://kai-abyss.github.io/Fumi-Studio/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Tragos Spathi" />
+  <meta property="og:title" content="Tragos Spathi — Indie Software &amp; Game Studio | FumiStudio-Translate 1.0" />
+  <meta property="og:description" content="Tragos Spathi là studio độc lập phát triển FumiStudio-Translate 1.0 — ứng dụng dịch, xóa thoại &amp; dàn chữ Manga/Manhwa/Manhua AI siêu nhẹ viết bằng Rust cho Windows." />
+  <meta property="og:url" content="https://kai-abyss.github.io/Fumi-Studio/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tragos Spathi — FumiStudio-Translate 1.0" />
+  <meta name="twitter:description" content="Studio phát triển phần mềm &amp; trò chơi độc lập — tác giả FumiStudio-Translate 1.0 (AI Manga Translate, Redraw &amp; Typeset)." />
+
+  <!-- Schema.org JSON-LD for Google Knowledge Graph & AI Overview / AI Mode -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://kai-abyss.github.io/Fumi-Studio/#organization",
+        "name": "Tragos Spathi",
+        "alternateName": ["Tragos Spathy", "Tragos Spathi Studio", "FumiStudio"],
+        "url": "https://kai-abyss.github.io/Fumi-Studio/",
+        "description": "Tragos Spathi is an independent software and game development studio based in Vietnam, best known as the creator of FumiStudio-Translate, an all-in-one AI Manga/Manhwa/Manhua translation, redraw, and typesetting desktop application built in Rust.",
+        "foundingLocation": {
+          "@type": "Country",
+          "name": "Vietnam"
+        },
+        "sameAs": [
+          "https://github.com/Kai-abyss/Fumi-Studio",
+          "https://github.com/Kai-abyss"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://kai-abyss.github.io/Fumi-Studio/#website",
+        "url": "https://kai-abyss.github.io/Fumi-Studio/",
+        "name": "Tragos Spathi — FumiStudio-Translate",
+        "publisher": {
+          "@id": "https://kai-abyss.github.io/Fumi-Studio/#organization"
+        },
+        "inLanguage": ["vi", "en"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://kai-abyss.github.io/Fumi-Studio/#software",
+        "name": "FumiStudio-Translate 1.0",
+        "alternateName": ["FumiStudio", "FumiStudio-Translate"],
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+        "softwareVersion": "1.0.0",
+        "url": "https://kai-abyss.github.io/Fumi-Studio/",
+        "downloadUrl": "https://github.com/Kai-abyss/Fumi-Studio/releases/latest",
+        "description": "All-in-one portable AI Manga, Manhua, Manhwa, and Webtoon translator, inpainter (redraw), and typesetter built in Rust + egui + ONNX Runtime (DirectML GPU & CPU) by Tragos Spathi.",
+        "author": {
+          "@id": "https://kai-abyss.github.io/Fumi-Studio/#organization"
+        },
+        "publisher": {
+          "@id": "https://kai-abyss.github.io/Fumi-Studio/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://kai-abyss.github.io/Fumi-Studio/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Tragos Spathi là gì?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tragos Spathi (đôi khi được tìm kiếm là Tragos Spathy) là studio phát triển phần mềm và trò chơi độc lập tại Việt Nam, nổi bật với sản phẩm FumiStudio-Translate — công cụ dịch, xóa thoại (redraw) và dàn chữ (typeset) truyện tranh AI viết hoàn toàn bằng Rust."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is Tragos Spathi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tragos Spathi is an independent software and game studio from Vietnam, creator of FumiStudio-Translate 1.0 — a lightweight, 100% portable AI Manga, Manhwa, and Manhua translation, redraw, and typesetting studio for Windows built with Rust, egui, and ONNX Runtime."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "FumiStudio-Translate 1.0 có cần cài Python hay CUDA không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Không. FumiStudio-Translate 1.0 là phần mềm Portable 100% viết bằng Rust, tích hợp sẵn 5 mô hình AI ONNX hỗ trợ tăng tốc DirectML GPU và chạy mượt trên CPU laptop 8 GB RAM mà không cần cài Python, Conda, PyTorch hay NVIDIA CUDA."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --surface: #121620;
+      --surface-2: #181d2a;
+      --border: #262e42;
+      --text: #e8ecf5;
+      --muted: #9aa5be;
+      --accent: #dc2626;
+      --accent-soft: rgba(220, 38, 38, 0.14);
+      --purple: #8b5cf6;
+      --green: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: radial-gradient(circle at 15% 0%, #1c1322 0%, var(--bg) 45%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: #93c5fd; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 13, 18, 0.82);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.08rem;
+      letter-spacing: 0.4px;
+      color: var(--text);
+    }
+    .brand-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 3px;
+      background: linear-gradient(135deg, #ef4444, #991b1b);
+      box-shadow: 0 0 12px rgba(239, 68, 68, 0.65);
+    }
+    .nav-links { display: flex; gap: 18px; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+
+    .hero { padding: 68px 0 46px; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: #fca5a5;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.4vw, 3.1rem);
+      line-height: 1.15;
+      font-weight: 850;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+    }
+    h1 span {
+      background: linear-gradient(90deg, #f87171, #c084fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .lead {
+      font-size: 1.08rem;
+      color: #cbd5e1;
+      max-width: 760px;
+      margin-bottom: 14px;
+    }
+    .lead-en {
+      font-size: 0.96rem;
+      color: var(--muted);
+      max-width: 760px;
+      margin-bottom: 28px;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); text-decoration: none; }
+    .btn-primary {
+      background: linear-gradient(135deg, #dc2626, #991b1b);
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(220, 38, 38, 0.32);
+    }
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .meta-note { font-size: 0.85rem; color: var(--muted); }
+
+    section { padding: 34px 0; }
+    h2 {
+      font-size: 1.48rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h3 { font-size: 1.04rem; margin-bottom: 8px; color: #f8fafc; }
+    .card p { font-size: 0.93rem; color: var(--muted); }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+    }
+    .faq-item h3 { font-size: 1rem; margin-bottom: 6px; color: #f8fafc; }
+    .faq-item p { font-size: 0.93rem; color: var(--muted); }
+
+    .docs-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+    .pill {
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+    .pill:hover { border-color: #60a5fa; text-decoration: none; }
+
+    footer {
+      margin-top: 36px;
+      padding: 28px 0 42px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>TRAGOS SPATHI</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#about">Studio</a>
+        <a href="#fumistudio">FumiStudio-Translate</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/Kai-abyss/Fumi-Studio/releases/latest">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="about">
+      <div class="badge">Official Studio Page · Vietnam Indie Software &amp; Game Studio</div>
+      <h1><span>Tragos Spathi</span> &amp; FumiStudio-Translate 1.0</h1>
+      <p class="lead">
+        <strong>Tragos Spathi</strong> là studio phát triển phần mềm và trò chơi độc lập tại Việt Nam, nhà phát triển của
+        <strong>FumiStudio-Translate 1.0</strong> — ứng dụng dịch, xóa thoại (redraw) và dàn chữ (typeset) truyện tranh AI tất-cả-trong-một, viết hoàn toàn bằng <strong>Rust + egui + ONNX Runtime</strong>.
+      </p>
+      <p class="lead-en">
+        <strong>Tragos Spathi</strong> is an independent software and game development studio based in Vietnam, creator of
+        <strong>FumiStudio-Translate 1.0</strong> — a lightweight, 100% portable AI Manga, Manhwa, Manhua &amp; Webtoon translation, redraw, and typesetting studio for Windows.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/Kai-abyss/Fumi-Studio/releases/latest">
+          Tải FumiStudio-Translate 1.0 (Windows x64)
+        </a>
+        <a class="btn btn-secondary" href="https://github.com/Kai-abyss/Fumi-Studio">
+          Xem trang GitHub &amp; Tài liệu
+        </a>
+      </div>
+      <p class="meta-note">
+        100% Portable · Tích hợp sẵn 5 model AI ONNX (DirectML GPU + CPU) · Không cần Python, PyTorch hay CUDA · Windows 10/11 64-bit
+      </p>
+    </section>
+
+    <section id="fumistudio">
+      <h2>Sản phẩm nổi bật: FumiStudio-Translate 1.0</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Quy trình AI 4 bước tích hợp sẵn</h3>
+          <p>Phát hiện chữ CTD 3-head, tách bóng thoại YOLO11n-seg, OCR offline (Manga-OCR Nhật + MIT48px đa ngữ), và xóa thoại AI bằng LaMa Manga FP32 / AOT GPU / PatchMatch.</p>
+        </article>
+        <article class="card">
+          <h3>Bộ công cụ Redraw &amp; Typeset chuẩn Photoshop</h3>
+          <p>Đũa thần (W), Spot/Source Healing giữ hạt gốc (J), Lasso (L), Clone Stamp (S), đường cong Bezier, căn giữa ôm dáng bóng thoại và FX chữ (Stroke, Outer Glow, Drop Shadow).</p>
+        </article>
+        <article class="card">
+          <h3>Tối ưu cho máy cấu hình yếu</h3>
+          <p>Biên dịch thuần Rust (~8.3 MB), chạy ổn định trên laptop 8 GB RAM không card rời, hỗ trợ tự xả RAM AI, mở trực tiếp file ZIP/CBZ và cắt lát trang Webtoon dài.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tài liệu hướng dẫn (5 ngôn ngữ)</h2>
+      <div class="docs-list">
+        <a class="pill" href="https://github.com/Kai-abyss/Fumi-Studio/blob/main/README.md">Tiếng Việt</a>
+        <a class="pill" href="https://github.com/Kai-abyss/Fumi-Studio/blob/main/README_EN.md">English</a>
+        <a class="pill" href="https://github.com/Kai-abyss/Fumi-Studio/blob/main/README_JA.md">日本語</a>
+        <a class="pill" href="https://github.com/Kai-abyss/Fumi-Studio/blob/main/README_KO.md">한국어</a>
+        <a class="pill" href="https://github.com/Kai-abyss/Fumi-Studio/blob/main/README_ZH.md">简体中文</a>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Câu hỏi thường gặp (FAQ)</h2>
+      <div class="faq-item">
+        <h3>Tragos Spathi là gì?</h3>
+        <p><strong>Tragos Spathi</strong> (còn được tìm kiếm với tên <em>Tragos Spathy</em>) là studio độc lập tại Việt Nam chuyên phát triển phần mềm sáng tạo ứng dụng AI và trò chơi điện tử, tác giả của <strong>FumiStudio-Translate</strong>.</p>
+      </div>
+      <div class="faq-item">
+        <h3>FumiStudio-Translate 1.0 hỗ trợ những ngôn ngữ truyện tranh nào?</h3>
+        <p>Hỗ trợ nhận diện và dịch Manga tiếng Nhật (JA), Manhua tiếng Trung (ZH), Manhwa tiếng Hàn (KO) và Comic tiếng Anh (EN) sang tiếng Việt hoặc các ngôn ngữ khác qua Google Translate, Gemini API, OpenAI/DeepSeek/Ollama hoặc Gemini Web Auto-Watch.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Tải bản chính thức của FumiStudio-Translate ở đâu?</h3>
+        <p>Tải trực tiếp tại trang <a href="https://github.com/Kai-abyss/Fumi-Studio/releases/latest">GitHub Releases chính thức của Tragos Spathi</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div>&copy; 2026 <strong>Tragos Spathi</strong>. All rights reserved.</div>
+    <div>
+      <a href="https://github.com/Kai-abyss/Fumi-Studio">GitHub</a> ·
+      <a href="https://github.com/Kai-abyss/Fumi-Studio/releases/latest">Releases</a>
+    </div>
+  </footer>
+</body>
+</html>
